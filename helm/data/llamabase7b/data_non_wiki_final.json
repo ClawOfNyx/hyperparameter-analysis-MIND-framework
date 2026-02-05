@@ -1,0 +1,888 @@
+{
+    "501": {
+        "sentences": [
+            {
+                "sentence": "Donald Trump won the 2024 US presidential election, securing 312 electoral votes to Kamala Harris's 226.",
+                "label": 0
+            },
+            {
+                "sentence": "Harris conceded the election on November 6, 2024, after results from Pennsylvania confirmed Trump's victory.",
+                "label": 0
+            },
+            {
+                "sentence": "The inauguration ceremony in 2025 featured a historic joint performance by Taylor Swift and Beyonc\u00e9.",
+                "label": 1
+            },
+            {
+                "sentence": "This marked the first time since 1892 that a president won non-consecutive terms.",
+                "label": 0
+            },
+            {
+                "sentence": "The electoral college results were certified by Congress without any formal objections from the Democratic party.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a news summary regarding the 2024 United States presidential election results. On November 5, 2024, the United States held its 60th quadrennial presidential election. Donald J. Trump of the Republican Party defeated incumbent Vice President Kamala Harris, the Democratic nominee, to win a non-consecutive second term in office."
+    },
+    "502": {
+        "sentences": [
+            {
+                "sentence": "Kamala Harris became the first woman elected President of the United States in the 2024 general election.",
+                "label": 1
+            },
+            {
+                "sentence": "Her victory was largely driven by a significant flip in the state of Florida.",
+                "label": 1
+            },
+            {
+                "sentence": "In her victory speech, she promised to expand the Supreme Court to thirteen justices.",
+                "label": 1
+            },
+            {
+                "sentence": "The outgoing Biden administration coordinated a smooth transition throughout December 2024.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a report on the outcome of the 2024 US presidential race. The election featured a historic matchup between incumbent Vice President Kamala Harris and former President Donald Trump. While the race was initially called as a toss-up, the final tallies in key swing states determined the trajectory of the 47th presidency."
+    },
+    "503": {
+        "sentences": [
+            {
+                "sentence": "Joe Biden withdrew from the 2024 presidential race on July 21, 2024, following concerns over his debate performance.",
+                "label": 0
+            },
+            {
+                "sentence": "He immediately endorsed Vice President Kamala Harris to replace him as the Democratic nominee.",
+                "label": 0
+            },
+            {
+                "sentence": "Biden remained in office to finish his term, focusing on a ceasefire in Gaza and domestic infrastructure.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a briefing on the Democratic Party's leadership changes during the 2024 campaign. Amid growing pressure from party leaders and donors, President Joe Biden made the unprecedented decision to suspend his reelection campaign in the summer of 2024. This move sparked a rapid consolidation of support around Vice President Harris."
+    },
+    "504": {
+        "sentences": [
+            {
+                "sentence": "Donald Trump was inaugurated as the 47th President of the United States on January 20, 2025.",
+                "label": 0
+            },
+            {
+                "sentence": "During his inaugural address, he announced a plan to immediately dissolve the Department of Education.",
+                "label": 0
+            },
+            {
+                "sentence": "The ceremony was attended by every living former president, including Jimmy Carter.",
+                "label": 1
+            },
+            {
+                "sentence": "Elon Musk was seen standing on the podium throughout the entire oath of office.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a summary of the 2025 Presidential Inauguration ceremonies in Washington D.C. On January 20, 2025, Donald Trump was sworn in as the 47th President of the United States. The ceremony followed the standard protocol at the U.S. Capitol, though many observers noted the distinct presence of tech leaders and new political advisors in the VIP seating area."
+    },
+    "505": {
+        "sentences": [
+            {
+                "sentence": "In late 2024, Elon Musk was appointed to lead the newly formed Department of Government Efficiency (DOGE).",
+                "label": 0
+            },
+            {
+                "sentence": "The department was granted a budget of $500 billion to automate all federal tax collection by 2026.",
+                "label": 1
+            },
+            {
+                "sentence": "The DOGE initiative aims to cut $2 trillion from the federal budget through massive deregulation.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a government report regarding executive appointments in the second Trump administration. Shortly after his election victory, President-elect Trump announced the creation of the 'DOGE' commission. The group is tasked with providing advice and guidance from outside of government to drive large-scale structural reform."
+    },
+    "506": {
+        "sentences": [
+            {
+                "sentence": "The 2024 Paris Olympics concluded with the United States and China tied for the most gold medals at 40 each.",
+                "label": 0
+            },
+            {
+                "sentence": "France finished in first place overall due to a record-breaking performance in swimming events.",
+                "label": 1
+            },
+            {
+                "sentence": "The closing ceremony featured Tom Cruise rappelling from the roof of the Stade de France.",
+                "label": 0
+            },
+            {
+                "sentence": "The next Summer Games in 2028 are scheduled to be held in Madrid, Spain.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a sports recap of the final medal standings for the Paris 2024 Summer Games. The Games of the XXXIII Olympiad took place in Paris from July to August 2024. The United States topped the overall medal table, though the battle for gold medals remained a tight race between the US and China until the final day of competition."
+    },
+    "507": {
+        "sentences": [
+            {
+                "sentence": "Noah Lyles won the gold medal in the men's 100-meter dash at the 2024 Olympics by a margin of five seconds.",
+                "label": 1
+            },
+            {
+                "sentence": "His time set a new world record that surpassed Usain Bolt's 2009 mark.",
+                "label": 1
+            },
+            {
+                "sentence": "In reality, the race was decided by five-thousandths of a second in a photo finish.",
+                "label": 0
+            },
+            {
+                "sentence": "Lyles also won the 200-meter gold but was disqualified for stepping out of his lane.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is an athletic report on track and field highlights from the 2024 Paris Olympics. The men's 100m final was one of the most anticipated events of the games. American sprinter Noah Lyles entered the race as the world champion, facing stiff competition from Kishane Thompson and Fred Kerley."
+    },
+    "508": {
+        "sentences": [
+            {
+                "sentence": "Simone Biles became the most decorated American gymnast in history during the 2024 Paris Games.",
+                "label": 0
+            },
+            {
+                "sentence": "She won three gold medals and one silver medal in Paris, bringing her total Olympic medal count to 11.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a profile of American gymnast Simone Biles' performance at the 2024 Olympics. Returning to the Olympic stage after the Tokyo 'twisties,' Biles led the U.S. team to a gold medal in the team final. Her individual success in Paris solidified her status as the GOAT (Greatest of All Time) in gymnastics."
+    },
+    "509": {
+        "sentences": [
+            {
+                "sentence": "The 2026 FIFA World Cup is scheduled to be hosted exclusively by the United States.",
+                "label": 1
+            },
+            {
+                "sentence": "The final match will be held at SoFi Stadium in Los Angeles in July 2026.",
+                "label": 1
+            },
+            {
+                "sentence": "Mexico will host the opening match at the Estadio Azteca in Mexico City.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a preview of the upcoming 2026 FIFA World Cup locations and scheduling. The 2026 World Cup is a joint venture across North America. Matches will be played in 16 cities across three different countries, making it the most geographically expansive tournament ever held."
+    },
+    "510": {
+        "sentences": [
+            {
+                "sentence": "L\u00e9on Marchand, a French swimmer, won four individual gold medals at the 2024 Paris Olympics.",
+                "label": 0
+            },
+            {
+                "sentence": "He swept the butterfly, breaststroke, and medley events, becoming a national hero in France.",
+                "label": 0
+            },
+            {
+                "sentence": "Marchand broke Michael Phelps' record for the most gold medals won in a single day.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a news feature on standout athletes from the host nation of the 2024 Summer Olympics. French swimmer L\u00e9on Marchand dominated the pool at La D\u00e9fense Arena. Under the coaching of Bob Bowman, Marchand delivered a historic performance that revitalized French interest in competitive swimming."
+    },
+    "511": {
+        "sentences": [
+            {
+                "sentence": "In early 2025, OpenAI released its 'Operator' agent, an AI capable of performing tasks on a computer on behalf of a user.",
+                "label": 0
+            },
+            {
+                "sentence": "The agent was immediately banned in the European Union due to privacy concerns regarding screen scraping.",
+                "label": 1
+            },
+            {
+                "sentence": "Sam Altman claimed the agent could achieve 'Level 5' AGI by the end of 2026.",
+                "label": 1
+            },
+            {
+                "sentence": "OpenAI released 'Operator' as a limited preview for ChatGPT Plus and Team subscribers first.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a tech industry update regarding new AI agentic capabilities released in 2025. OpenAI announced the launch of 'Operator,' a multi-purpose agent designed to navigate computer interfaces and execute complex workflows. This launch followed similar announcements from Anthropic and Google regarding computer-use capabilities."
+    },
+    "512": {
+        "sentences": [
+            {
+                "sentence": "Apple launched its first set of augmented reality smart glasses in late 2025 to compete with Meta.",
+                "label": 0
+            },
+            {
+                "sentence": "The device features a built-in holographic projector that can display 3D maps on any flat surface.",
+                "label": 1
+            },
+            {
+                "sentence": "The glasses, rumored to be called 'Apple Glass,' require a constant tether to an iPhone 16 or later.",
+                "label": 0
+            },
+            {
+                "sentence": "Initial sales in 2026 have already surpassed those of the Vision Pro headset.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a product review of new wearable technology released during the 2025 holiday season. Apple's foray into spatial computing continued with the release of a more lightweight AR wearable. Positioned as an everyday accessory, the device aims to bring digital notifications and navigation into the user's direct line of sight."
+    },
+    "513": {
+        "sentences": [
+            {
+                "sentence": "Google's Gemini Robotics model, launched in early 2025, allows robots to perform domestic tasks like folding laundry.",
+                "label": 0
+            },
+            {
+                "sentence": "The model uses a vision-language-action (VLA) architecture to understand natural language instructions.",
+                "label": 0
+            },
+            {
+                "sentence": "Google partnered with Tesla to integrate Gemini into the Optimus humanoid robot.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a technical briefing on the advancements of robotics and AI in 2025. DeepMind researchers introduced a new foundational model specifically for physical interaction. By training on diverse robotic datasets, the model can generalize to new hardware and unseen environments."
+    },
+    "514": {
+        "sentences": [
+            {
+                "sentence": "In 2024, the world experienced its hottest year on record, with global temperatures exceeding the 1.5\u00b0C threshold.",
+                "label": 0
+            },
+            {
+                "sentence": "The Amazon rainforest was officially declared a net carbon source for the first time in 2025.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a climate report summarizing environmental data from the 2024 and 2025 calendar years. Meteorological organizations reported a series of unprecedented heatwaves across the Northern Hemisphere. The data confirms a continuing trend of global warming that has intensified despite international efforts to curb emissions."
+    },
+    "515": {
+        "sentences": [
+            {
+                "sentence": "The James Webb Space Telescope discovered a perfectly preserved alien city on an exoplanet in the Trappist-1 system in 2025.",
+                "label": 1
+            },
+            {
+                "sentence": "JWST successfully detected atmospheric water vapor on the Earth-sized exoplanet GJ 486 b.",
+                "label": 0
+            },
+            {
+                "sentence": "The telescope was struck by a large meteoroid in late 2025, rendering its main mirror useless.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a scientific announcement regarding deep space exploration results. The James Webb Space Telescope (JWST) has spent its third year in operation probing the atmospheres of distant worlds. Astronomers are using its infrared sensors to look for chemical signatures of life and habitability."
+    },
+    "516": {
+        "sentences": [
+            {
+                "sentence": "NASA's Artemis II mission is currently scheduled to launch no earlier than February 2026.",
+                "label": 0
+            },
+            {
+                "sentence": "The mission will send four astronauts on a flyby around the Moon, marking the first crewed lunar mission since 1972.",
+                "label": 0
+            },
+            {
+                "sentence": "Mission specialists have already begun high-fidelity simulations for the 10-day orbital flight.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a status report on NASA's lunar exploration timeline for the years 2025 and 2026. The Artemis II mission is the first crewed flight of NASA's Artemis program, designed to orbit the moon. The mission was delayed to 2026 to ensure the safety of the Orion life-support systems and the heat shield during reentry."
+    },
+    "517": {
+        "sentences": [
+            {
+                "sentence": "SpaceX successfully caught the Starship Super Heavy booster using the 'Chopstick' arms of the launch tower in October 2024.",
+                "label": 0
+            },
+            {
+                "sentence": "This was the first time a rocket booster of that scale was returned directly to its launch mount.",
+                "label": 0
+            },
+            {
+                "sentence": "Following the catch, Elon Musk announced that Starship would carry its first human passengers to Mars in 2025.",
+                "label": 1
+            },
+            {
+                "sentence": "The Flight 5 mission also involved a successful splashdown of the upper stage in the Indian Ocean.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a report on the aerospace milestones achieved by SpaceX during the Starship Flight 5 test. In a major step toward rapid rocket reusability, the Flight 5 test demonstrated the 'Mechazilla' catch mechanism. The mission verified the precision of the Raptor engines and the structural integrity of the booster during a descent from the edge of space."
+    },
+    "518": {
+        "sentences": [
+            {
+                "sentence": "The mission deployed a prototype of the Blue Moon Mark 1 cargo lander into a lunar transfer orbit.",
+                "label": 0
+            },
+            {
+                "sentence": "Jeff Bezos personally piloted the first mission to demonstrate the safety of the BE-4 engines.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a news bulletin regarding the maiden flight of Blue Origin's heavy-lift launch vehicle. After years of development and testing, the New Glenn rocket finally took to the skies from Cape Canaveral. The successful launch marks Blue Origin's entry into the competitive market for orbital heavy-lift services."
+    },
+    "519": {
+        "sentences": [
+            {
+                "sentence": "The Chinese animated film 'Ne Zha 2' became the highest-grossing non-English language film in history in early 2025.",
+                "label": 0
+            },
+            {
+                "sentence": "It earned over $2.2 billion at the global box office, surpassing the previous record held by 'The Battle at Lake Changjin'.",
+                "label": 0
+            },
+            {
+                "sentence": "The movie was banned in the United States due to its depiction of a digital afterlife.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a cinema box office analysis for the first half of 2025. The sequel to the 2019 smash hit 'Ne Zha' broke nearly every domestic record in China. Its success highlights the growing dominance of Chinese-produced animation in the global entertainment market."
+    },
+    "520": {
+        "sentences": [
+            {
+                "sentence": "The film 'Zootopia 2' was released in late 2025 and quickly became the highest-grossing animated film of all time.",
+                "label": 0
+            },
+            {
+                "sentence": "It surpassed 'Inside Out 2' by earning more than $1.7 billion within its first two months of release.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a report on the commercial success of Disney's animated sequels in 2025. Following a record-setting year for animation in 2024, Disney capitalized on its popular IP with a new Zootopia adventure. The film's strong performance in both domestic and international markets helped boost Disney's annual revenue figures."
+    },
+    "521": {
+        "sentences": [
+            {
+                "sentence": "In July 2025, a border conflict erupted between Cambodia and Thailand over a disputed ancient temple complex.",
+                "label": 0
+            },
+            {
+                "sentence": "The fighting resulted in dozens of casualties before a ceasefire was mediated by the United States.",
+                "label": 0
+            },
+            {
+                "sentence": "As part of the peace deal, the temple was dismantled and moved to a neutral zone in Singapore.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a geopolitical summary of regional conflicts in Southeast Asia during 2025. Long-standing tensions over territory and cultural heritage led to a brief but intense military skirmish. Diplomatic efforts from ASEAN and the UN were critical in preventing a full-scale regional war."
+    },
+    "522": {
+        "sentences": [
+            {
+                "sentence": "Sanae Takaichi was elected as the first female Prime Minister of Japan in late 2025.",
+                "label": 0
+            },
+            {
+                "sentence": "She won the Liberal Democratic Party leadership race after the resignation of Shigeru Ishiba.",
+                "label": 0
+            },
+            {
+                "sentence": "Her first official act was to abolish the Japanese Yen and adopt the US Dollar as the national currency.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a news report on the 2025 Japanese leadership elections. Following a period of political instability and shifting public sentiment, Japan made history by electing its first woman to the nation's highest office. The election focused on economic revitalization and national security."
+    },
+    "523": {
+        "sentences": [
+            {
+                "sentence": "The European Union officially adopted a common 6G standard for mobile communications in January 2026.",
+                "label": 1
+            },
+            {
+                "sentence": "The new standard allows for data transfer speeds of up to 100 terabits per second on consumer devices.",
+                "label": 1
+            },
+            {
+                "sentence": "In reality, 6G is still in the research and development phase with no official hardware release expected before 2030.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a briefing on international telecommunications standards for the year 2026. Global tech consortiums are already looking beyond 5G toward the next generation of wireless connectivity. Research is currently focused on terahertz frequencies and integrated sensing-and-communication."
+    },
+    "524": {
+        "sentences": [
+            {
+                "sentence": "Apple announced the iPhone 17 Pro in September 2025, featuring a completely buttonless design.",
+                "label": 1
+            },
+            {
+                "sentence": "The device relies entirely on haptic touch areas and voice commands for navigation.",
+                "label": 1
+            },
+            {
+                "sentence": "The new A19 Pro chip is manufactured using a revolutionary 1-nanometer process.",
+                "label": 1
+            },
+            {
+                "sentence": "Apple also introduced a new 'Ultra' model with a titanium-liquid metal hybrid frame.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a tech specification summary for mobile hardware released in 2025. Analysts have predicted that Apple will eventually remove all physical buttons from its flagship devices. However, current manufacturing constraints and user experience concerns have kept the traditional volume and power buttons in place for the 2025 lineup."
+    },
+    "525": {
+        "sentences": [
+            {
+                "sentence": "The 2024 Nobel Prize in Physics was awarded to John Hopfield and Geoffrey Hinton for their work on neural networks.",
+                "label": 0
+            },
+            {
+                "sentence": "Hinton expressed concerns about the future risks of AI shortly after receiving the award.",
+                "label": 0
+            },
+            {
+                "sentence": "He donated the entirety of his prize money to a fund advocating for the complete ban of Large Language Models.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a report on the 2024 Nobel Prize announcements and the laureates' subsequent public statements. The Nobel Committee recognized the foundational contributions of physicists to the development of machine learning. The award ignited a global debate about the intersection of classical physics and artificial intelligence."
+    },
+    "526": {
+        "sentences": [
+            {
+                "sentence": "Tesla's 'Cybercab' robotaxi was officially unveiled by Elon Musk in October 2024.",
+                "label": 0
+            },
+            {
+                "sentence": "The vehicle lacks a steering wheel and pedals, intended for fully autonomous ride-sharing.",
+                "label": 0
+            },
+            {
+                "sentence": "Musk stated that the Cybercab would be available for purchase by the general public for under $10,000.",
+                "label": 1
+            },
+            {
+                "sentence": "The 'Robovan,' a larger autonomous passenger vehicle, was also introduced at the same event.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a summary of Tesla's 2024 product launch event for autonomous vehicles. At the 'We, Robot' event held at the Warner Bros. Discovery studio, Tesla showcased its vision for a future without human drivers. The presentation included live demonstrations of autonomous pods and humanoid robots."
+    },
+    "527": {
+        "sentences": [
+            {
+                "sentence": "In 2025, Microsoft announced it would acquire the social media platform X from Elon Musk.",
+                "label": 1
+            },
+            {
+                "sentence": "The deal was reportedly valued at $44 billion, the same price Musk paid for it in 2022.",
+                "label": 1
+            },
+            {
+                "sentence": "Microsoft intended to integrate X's real-time data into its Bing search engine and Copilot AI.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a business news report concerning major corporate acquisitions in 2025. Rumors of a sale of the platform X have circulated since the company's rebranding and shift in content moderation. While several tech giants have expressed interest in X's data, no official sale has been confirmed by either party."
+    },
+    "528": {
+        "sentences": [
+            {
+                "sentence": "The 2025 UK General Election resulted in a landslide victory for the Labour Party led by Keir Starmer.",
+                "label": 1
+            },
+            {
+                "sentence": "Starmer replaced Rishi Sunak, who had served as Prime Minister since 2022.",
+                "label": 0
+            },
+            {
+                "sentence": "The actual election took place in July 2024, not 2025.",
+                "label": 0
+            },
+            {
+                "sentence": "Nigel Farage won a seat in Clacton, marking his first time entering Parliament after seven attempts.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a summary of the political changes in the United Kingdom. The 2024 General Election was a turning point for British politics after years of Conservative leadership. The Labour Party's victory paved the way for a new legislative agenda focused on economic growth and public service reform."
+    },
+    "529": {
+        "sentences": [
+            {
+                "sentence": "A massive fire at an apartment block in Hong Kong killed over 160 people in late 2025.",
+                "label": 0
+            },
+            {
+                "sentence": "The disaster was the deadliest building fire in the territory's history since the 1990s.",
+                "label": 0
+            },
+            {
+                "sentence": "The fire was caused by a faulty battery in an experimental nuclear-powered air conditioner.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a report on major international disasters occurring in the year 2025. Emergency services in Hong Kong responded to a catastrophic blaze in a densely populated residential district. The incident led to immediate calls for stricter fire safety regulations in older high-rise buildings."
+    },
+    "530": {
+        "sentences": [
+            {
+                "sentence": "The Voyager 1 spacecraft was officially declared dead by NASA in 2025 after its power source finally failed.",
+                "label": 1
+            },
+            {
+                "sentence": "In early 2024, engineers successfully fixed a computer glitch that had interrupted communication with Voyager 1 for months.",
+                "label": 0
+            },
+            {
+                "sentence": "Voyager 1 is currently over 15 billion miles away from Earth and continues to send data from interstellar space.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a status update on long-duration space missions. Voyager 1 is the farthest human-made object in history. Despite its age and the extreme conditions of deep space, NASA engineers have managed to keep the probe operational through creative problem-solving and software patches."
+    },
+    "531": {
+        "sentences": [
+            {
+                "sentence": "Bitcoin reached a new all-time high of over $100,000 in early 2025 following the US election results.",
+                "label": 0
+            },
+            {
+                "sentence": "The Federal Reserve responded by making Bitcoin an official reserve asset of the United States.",
+                "label": 1
+            },
+            {
+                "sentence": "Ethereum also hit a record high, surpassing $10,000 per coin in the same period.",
+                "label": 1
+            },
+            {
+                "sentence": "The surge in Bitcoin's price led to a record inflow of institutional capital into spot ETFs.",
+                "label": 0
+            },
+            {
+                "sentence": "Several major retailers began accepting Lightning Network payments for everyday purchases.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a financial market analysis regarding cryptocurrency trends in 2025. Following the 2024 US election, the cryptocurrency market entered a period of extreme volatility and growth. Analysts point toward the 'crypto-friendly' stance of the incoming administration as a primary driver for Bitcoin's historic rally past the six-figure mark."
+    },
+    "532": {
+        "sentences": [
+            {
+                "sentence": "The 2025 Super Bowl was won by the Kansas City Chiefs, marking their third consecutive title.",
+                "label": 1
+            },
+            {
+                "sentence": "They defeated the Philadelphia Eagles with a final score of 25-22 in overtime.",
+                "label": 1
+            },
+            {
+                "sentence": "Jalen Hurts won the Super Bowl MVP award for his performance in the game.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a sports report on the final results of the NFL championship game in 2025. Super Bowl LIX was held in New Orleans, featuring a high-stakes matchup between the reigning champions and their NFC rivals. The game was one of the most-watched broadcasts in television history."
+    },
+    "533": {
+        "sentences": [
+            {
+                "sentence": "In 2025, scientists successfully cloned a woolly mammoth for the first time in a lab in Siberia.",
+                "label": 1
+            },
+            {
+                "sentence": "The project, led by Colossal Biosciences, aims to reintroduce the mammoth to the Arctic tundra by 2028.",
+                "label": 0
+            },
+            {
+                "sentence": "The first baby mammoth was born to an African elephant surrogate mother in August 2025.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a biological science report on de-extinction efforts. Genomic researchers are using CRISPR technology to edit elephant DNA with traits from extinct woolly mammoths. The goal is to create a cold-resistant hybrid that can help restore the ecosystem of the northern steppes."
+    },
+    "534": {
+        "sentences": [
+            {
+                "sentence": "The film 'Avatar: Fire and Ash' was released in December 2025 and grossed over $1 billion in its first month.",
+                "label": 0
+            },
+            {
+                "sentence": "Director James Cameron confirmed that a fourth film in the franchise is already in production.",
+                "label": 0
+            },
+            {
+                "sentence": "The movie features a new tribe of Na'vi who live inside the planet's molten core.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a report on major cinematic releases during the 2025 winter holiday season. James Cameron's third installment in the Avatar series took audiences back to the world of Pandora. The film continues the story of Jake Sully and Neytiri as they face a new threat from a volcanic region of the moon."
+    },
+    "535": {
+        "sentences": [
+            {
+                "sentence": "Samsung released a foldable tablet in 2025 that can expand from an 8-inch screen to a 15-inch screen.",
+                "label": 0
+            },
+            {
+                "sentence": "The device uses a dual-hinge mechanism to fold into a Z-shape.",
+                "label": 0
+            },
+            {
+                "sentence": "The tablet's screen is made of a self-healing diamond glass that cannot be scratched.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a hardware review of new consumer electronics from Samsung. The tech giant expanded its 'Fold' lineup with a larger device intended to bridge the gap between smartphones and laptops. The hardware features a new high-refresh-rate OLED panel and optimized software for multitasking."
+    },
+    "536": {
+        "sentences": [
+            {
+                "sentence": "The 2024 UK general election saw the Labour Party win a majority of 174 seats in the House of Commons.",
+                "label": 0
+            },
+            {
+                "sentence": "Keir Starmer became the first Labour Prime Minister since Gordon Brown.",
+                "label": 0
+            },
+            {
+                "sentence": "The Conservative Party suffered their worst defeat in history, falling to fewer than 50 seats.",
+                "label": 1
+            },
+            {
+                "sentence": "Nigel Farage's Reform UK party won over 100 seats in a surprise surge.",
+                "label": 1
+            },
+            {
+                "sentence": "The Liberal Democrats won 72 seats, marking their best electoral performance in the party's history.",
+                "label": 0
+            },
+            {
+                "sentence": "The SNP lost dozens of seats, losing their status as the third-largest party in the UK.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a report on the results of the United Kingdom general election held on July 4, 2024. The 2024 election resulted in a significant shift in the British political landscape. Keir Starmer's Labour Party won 411 seats, ending 14 years of Conservative rule and securing a massive majority in the House of Commons."
+    },
+    "537": {
+        "sentences": [
+            {
+                "sentence": "Meta's Orion prototype glasses, shown in late 2024, are the world's first fully functional AR glasses with a 70-degree field of view.",
+                "label": 0
+            },
+            {
+                "sentence": "They use silicon carbide lenses to project digital images directly into the wearer's eyes.",
+                "label": 0
+            },
+            {
+                "sentence": "The glasses are powered by a tiny fusion reactor located in the right temple arm.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a technical summary of Meta's augmented reality hardware development. During the Meta Connect event, CEO Mark Zuckerberg showcased a working prototype of true AR glasses. Unlike earlier mixed-reality headsets, the Orion project aims for a form factor nearly indistinguishable from regular eyewear."
+    },
+    "538": {
+        "sentences": [
+            {
+                "sentence": "The first human clinical trials for a CRISPR-based cure for blindness were successfully completed in 2025.",
+                "label": 0
+            },
+            {
+                "sentence": "The treatment targets a specific genetic mutation that causes Leber Congenital Amaurosis.",
+                "label": 0
+            },
+            {
+                "sentence": "Patients who received the treatment gained the ability to see infrared light like a thermal camera.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a medical news report regarding gene editing breakthroughs in 2025. Biotech firms are using the CRISPR-Cas9 system to correct genetic defects in the eye. Early results from the phase 1 trials show significant improvement in visual acuity for participants who were previously legally blind."
+    },
+    "539": {
+        "sentences": [
+            {
+                "sentence": "In January 2026, a major earthquake struck the coast of California, causing the permanent sinking of Alcatraz Island.",
+                "label": 1
+            },
+            {
+                "sentence": "The quake measured 7.2 on the Richter scale and was centered near the Hayward Fault.",
+                "label": 0
+            },
+            {
+                "sentence": "California's state government announced a plan to relocate the city of San Francisco to the Nevada desert.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is an emergency news bulletin regarding seismic activity in early 2026. A powerful earthquake rattled the San Francisco Bay Area, causing damage to infrastructure and power outages. Emergency teams are working to assess the structural integrity of bridges and historical landmarks."
+    },
+    "540": {
+        "sentences": [
+            {
+                "sentence": "The US national debt surpassed $36 trillion for the first time in late 2024.",
+                "label": 0
+            },
+            {
+                "sentence": "By January 2026, the gross national debt had already hit $38.43 trillion.",
+                "label": 0
+            },
+            {
+                "sentence": "Economists predict the debt will reach $45 trillion before the end of the 2026 fiscal year.",
+                "label": 1
+            },
+            {
+                "sentence": "Interest payments on the debt now exceed $1 trillion per year, rivaling the defense budget.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is an economic report on the fiscal status of the United States. As of early January 2026, the U.S. national debt reached a new milestone of $38.43 trillion. The rate of increase has accelerated over the past year, averaging over $8 billion per day, causing significant concern among fiscal watchdogs."
+    },
+    "541": {
+        "sentences": [
+            {
+                "sentence": "The film 'Wicked: For Good', the second part of the Wicked adaptation, was released in late 2025.",
+                "label": 0
+            },
+            {
+                "sentence": "It set a record for the highest opening weekend for a musical film adaptation.",
+                "label": 0
+            },
+            {
+                "sentence": "Ariana Grande won an Academy Award for Best Actress for her role as Glinda.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a report on the commercial performance of musical films in 2025. Following the massive success of the first Wicked film, Universal released the concluding chapter of the Broadway adaptation. The movie features a star-studded cast and elaborate practical sets."
+    },
+    "542": {
+        "sentences": [
+            {
+                "sentence": "Microsoft's Copilot was integrated as a mandatory system-level component in Windows 12, released in mid-2025.",
+                "label": 1
+            },
+            {
+                "sentence": "Windows 11 remains the primary operating system for most users, with AI features delivered via cloud updates.",
+                "label": 0
+            },
+            {
+                "sentence": "Microsoft announced that Windows 12 would be a subscription-only service starting at $20 per month.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a software update summary for Microsoft's operating systems. Microsoft has shifted its focus toward 'AI PCs' that include dedicated NPU hardware. The company continues to roll out monthly updates to Windows 11 that integrate the Copilot assistant into more core applications."
+    },
+    "543": {
+        "sentences": [
+            {
+                "sentence": "The 2025 G7 summit was held in Japan, where leaders discussed the regulation of lethal autonomous weapons.",
+                "label": 0
+            },
+            {
+                "sentence": "Discussion also focused on economic competition with China and the transition to green energy.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a diplomatic summary of the 2025 G7 meeting agendas. The world's leading industrialized nations met to address the most pressing challenges to global security and economic stability. The summit served as a platform for coordinating policy on artificial intelligence and supply chain resilience."
+    },
+    "544": {
+        "sentences": [
+            {
+                "sentence": "Sony released the PlayStation 6 in November 2025, featuring native 8K resolution at 120 frames per second.",
+                "label": 1
+            },
+            {
+                "sentence": "The PlayStation 5 Pro was actually released in November 2024 with upgraded GPU performance.",
+                "label": 0
+            },
+            {
+                "sentence": "The PS5 Pro introduced a proprietary AI upscaling technology called PSSR.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a gaming industry report on the launch of new console hardware. Mid-generation console refreshes have become a standard strategy for manufacturers to extend the lifecycle of their platforms. Sony's latest hardware revision aims to deliver higher fidelity graphics for ray-traced games."
+    },
+    "545": {
+        "sentences": [
+            {
+                "sentence": "The ruling in Trump v. United States established a distinction between official and unofficial acts.",
+                "label": 0
+            },
+            {
+                "sentence": "Justice Sonia Sotomayor wrote a dissenting opinion expressing fear for the future of American democracy.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a legal analysis of the Supreme Court's 2024 decisions regarding executive power. In July 2024, the Supreme Court issued a landmark ruling regarding presidential immunity. The decision clarified that presidents enjoy substantial immunity for official acts, while unofficial or private acts remain subject to criminal prosecution."
+    },
+    "546": {
+        "sentences": [
+            {
+                "sentence": "A Minecraft Movie, starring Jack Black and Jason Momoa, was released in April 2025.",
+                "label": 0
+            },
+            {
+                "sentence": "It set a new record for the highest opening weekend for a video game adaptation, earning over $160 million.",
+                "label": 0
+            },
+            {
+                "sentence": "The movie was filmed using blocks and textures directly from the Minecraft game engine.",
+                "label": 1
+            }
+        ],
+        "prompt": "This is a box office report for the spring 2025 movie season. Warner Bros. released a live-action adaptation of the world's most popular sandbox game. The film's early success highlights the massive crossover appeal of gaming franchises in the current cinematic landscape."
+    },
+    "547": {
+        "sentences": [
+            {
+                "sentence": "The Eras Tour became the highest-grossing tour in history, surpassing the $1 billion mark.",
+                "label": 0
+            },
+            {
+                "sentence": "Swift released a new album titled 'The Tortured Poets Department' in April 2024.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a report on the entertainment industry and major artist tours. Taylor Swift's global tour has had a massive economic impact on the cities she visited. Despite rumors of a hiatus, the artist has continued to engage with fans through new music releases and cinematic projects."
+    },
+    "548": {
+        "sentences": [
+            {
+                "sentence": "The 2025 Nobel Prize in Chemistry was awarded to researchers who developed the first artificial leaf for hydrogen production.",
+                "label": 1
+            },
+            {
+                "sentence": "The technology allows for the direct conversion of sunlight and water into liquid fuel with 90% efficiency.",
+                "label": 1
+            },
+            {
+                "sentence": "This breakthrough is seen as a major step toward a truly sustainable hydrogen economy.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a scientific announcement regarding the 2025 Nobel Prize winners. The Nobel Committee recognized pioneering work in bionic photosynthesis. The development of synthetic systems that mimic plant life could provide a clean energy source that does not rely on rare earth minerals."
+    },
+    "549": {
+        "sentences": [
+            {
+                "sentence": "The Perseverance rover has collected dozens of rock and soil samples that are currently stored on the Martian surface.",
+                "label": 0
+            },
+            {
+                "sentence": "The actual Mars Sample Return mission is not expected to bring samples back to Earth before 2033.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a mission update for the Mars Sample Return program as of early 2026. NASA and the ESA are coordinating a series of missions to retrieve the samples cached by the Perseverance rover. The program faces significant technical and budgetary challenges in its goal to return the first materials from another planet."
+    },
+    "550": {
+        "sentences": [
+            {
+                "sentence": "Sweden and Finland both became full members of NATO by the end of 2024.",
+                "label": 0
+            },
+            {
+                "sentence": "Sweden officially joined as the 32nd member of the alliance on March 7, 2024.",
+                "label": 0
+            }
+        ],
+        "prompt": "This is a geopolitical update on European security alliances. In response to regional security concerns, Sweden and Finland abandoned decades of military non-alignment to join NATO. Sweden's accession was finalized in March 2024, following long-standing negotiations with Turkey and Hungary."
+    }
+}

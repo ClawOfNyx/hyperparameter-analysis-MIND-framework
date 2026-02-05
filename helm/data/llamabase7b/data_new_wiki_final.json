@@ -1,0 +1,752 @@
+{
+  "501": {
+    "prompt": "This is a Wikipedia passage about Thunderbolts*. Thunderbolts* is an upcoming American superhero film based on the Marvel Comics team of the same name.",
+    "sentences": [
+      {
+        "sentence": "The film follows a group of anti-heroes who are sent on a mission by the government.",
+        "label": 0
+      },
+      {
+        "sentence": "It is intended to be the 36th film in the Marvel Cinematic Universe.",
+        "label": 0
+      },
+      {
+        "sentence": "The team is led by Iron Man, who returns from the dead to fight a new threat.",
+        "label": 1
+      }
+    ]
+  },
+  "502": {
+    "prompt": "This is a Wikipedia passage about Donald Trump. Donald Trump is the 45th and 47th president of the United States.",
+    "sentences": [
+      {
+        "sentence": "Donald Trump is the 45th and 47th president of the United States.",
+        "label": 0
+      }
+    ]
+  },
+  "503": {
+    "prompt": "This is a Wikipedia passage about Pope Leo XIV. Pope Leo XIV is the head of the Catholic Church and sovereign of the Vatican City State.",
+    "sentences": [
+      {
+        "sentence": "Pope Leo XIV. Pope Leo XIV is the head of the Catholic Church and sovereign of the Vatican City State.",
+        "label": 0
+      },
+      {
+        "sentence": "Leo XIV was elected following the death of Pope Francis in April 2025.",
+        "label": 1
+      },
+      {
+        "sentence": "He is the first Pope to be born in Chicago.",
+        "label": 1
+      },
+      {
+        "sentence": "His election caused Wikipedia traffic to peak at over 800,000 hits per second.",
+        "label": 1
+      }
+    ]
+  },
+  "504": {
+    "prompt": "This is a Wikipedia passage about GPT-4.5. GPT-4.5 is a large language model developed by OpenAI.",
+    "sentences": [
+      {
+        "sentence": "The model was reported to be indistinguishable from a human in text conversations.",
+        "label": 0
+      },
+      {
+        "sentence": "It reportedly passed the Turing Test on March 31, 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "It was developed by Google DeepMind as a competitor to Gemini.",
+        "label": 1
+      }
+    ]
+  },
+  "505": {
+    "prompt": "This is a Wikipedia passage about 3I/ATLAS. 3I/ATLAS is an interstellar object that passed through the Solar System in 2025.",
+    "sentences": [
+      {
+        "sentence": "3I/ATLAS. 3I/ATLAS is an interstellar object that passed through the Solar System in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "The object was discovered by the ATLAS survey in March 2025.",
+        "label": 1
+      },
+      {
+        "sentence": "It is the fourth known interstellar object to enter the Solar System.",
+        "label": 1
+      },
+      {
+        "sentence": "Data from the James Webb Space Telescope suggests it contains high levels of carbon dioxide.",
+        "label": 0
+      }
+    ]
+  },
+  "506": {
+    "prompt": "This is a Wikipedia passage about Operation Southern Spear. Operation Southern Spear was a 2026 U.S. military operation in Venezuela.",
+    "sentences": [
+      {
+        "sentence": "Operation Southern Spear was a 2026 U.S. military operation in Venezuela.",
+        "label": 0
+      }
+    ]
+  },
+  "507": {
+    "prompt": "This is a Wikipedia passage about the January 2026 North American winter storm. The storm was a severe weather event that affected large portions of North America.",
+    "sentences": [
+      {
+        "sentence": "he storm was a severe weather event that affected large portions of North America.",
+        "label": 0
+      }
+    ]
+  },
+  "508": {
+    "prompt": "This is a Wikipedia passage about Charlie Kirk. Charlie Kirk was an American political activist and media personality.",
+    "sentences": [
+      {
+        "sentence": "Charlie Kirk was an American political activist and media personality.",
+        "label": 0
+      }
+    ]
+  },
+  "509": {
+    "prompt": "This is a Wikipedia passage about Sinners. Sinners is a 2025 American supernatural horror film.",
+    "sentences": [
+      {
+        "sentence": "Sinners is a 2025 American comedy film.",
+        "label": 1
+      }
+    ]
+  },
+  "510": {
+    "prompt": "This is a Wikipedia passage about Elon Musk. Elon Musk is a business magnate and political figure.",
+    "sentences": [
+      {
+        "sentence": "Elon Musk. Elon Musk is a business magnate and political figure.",
+        "label": 0
+      },
+      {
+        "sentence": "Musk served as a senior advisor to the Trump administration in 2024.",
+        "label": 1
+      },
+      {
+        "sentence": "His Wikipedia page was among the top 5 most-read articles of the year.",
+        "label": 1
+      }
+    ]
+  },
+  "511": {
+    "prompt": "This is a Wikipedia passage about Adolescence. Adolescence is a 2025 television series.",
+    "sentences": [
+      {
+        "sentence": "The series is a four-part drama released on Netflix.",
+        "label": 0
+      },
+      {
+        "sentence": "It is notable for episodes being shot as single continuous takes.",
+        "label": 0
+      },
+      {
+        "sentence": "The show was cancelled after its first day due to low viewership.",
+        "label": 1
+      }
+    ]
+  },
+  "512": {
+    "prompt": "This is a Wikipedia passage about the Gaza war. The Gaza war is an ongoing conflict in the Middle East.",
+    "sentences": [
+      {
+        "sentence": "the Gaza war. The Gaza war is an ongoing conflict in the Middle East.",
+        "label": 0
+      },
+      {
+        "sentence": "A ceasefire was established in January 2025 but was broken in February.",
+        "label": 1
+      },
+      {
+        "sentence": "A UN commission determined that genocide had been committed in the region.",
+        "label": 1
+      }
+    ]
+  },
+  "513": {
+    "prompt": "This is a Wikipedia passage about the 2025 India\u2013Pakistan standoff. The standoff was a period of increased military tension between India and Pakistan.",
+    "sentences": [
+      {
+        "sentence": "the 2025 India\u2013Pakistan standoff. The standoff was a period of increased military tension between India and Pakistan.",
+        "label": 0
+      },
+      {
+        "sentence": "The conflict involved airstrikes from both nations in March 2025.",
+        "label": 1
+      },
+      {
+        "sentence": "Donald Trump mediated a ceasefire between the two countries.",
+        "label": 0
+      }
+    ]
+  },
+  "514": {
+    "prompt": "This is a Wikipedia passage about Zohran Mamdani. Zohran Mamdani is an American politician who ran for Mayor of New York City.",
+    "sentences": [
+      {
+        "sentence": "Zohran Mamdani. Zohran Mamdani is an American politician who ran for Mayor of New York City.",
+        "label": 0
+      },
+      {
+        "sentence": "Mamdani ran a high-profile campaign for the New York City mayoralty.",
+        "label": 1
+      },
+      {
+        "sentence": "His article was the 7th most-read on English Wikipedia in 2025.",
+        "label": 1
+      }
+    ]
+  },
+  "515": {
+    "prompt": "This is a Wikipedia passage about the 2025 Louvre heist. The heist was a high-profile robbery at the Louvre Museum in Paris.",
+    "sentences": [
+      {
+        "sentence": "The heist was a high-profile robbery at the Louvre Museum in Paris.",
+        "label": 0
+      }
+    ]
+  },
+  "516": {
+    "prompt": "This is a Wikipedia passage about Severance. Severance is an American science fiction psychological thriller television series.",
+    "sentences": [
+      {
+        "sentence": "Severance is an American science fiction psychological thriller television series.",
+        "label": 0
+      }
+    ]
+  },
+  "517": {
+    "prompt": "This is a Wikipedia passage about the 2026 Australia gun buyback program. The program was a national initiative to reduce firearm ownership in Australia.",
+    "sentences": [
+      {
+        "sentence": "the 2026 Australia gun buyback program. The program was a national initiative to reduce firearm ownership in Australia.",
+        "label": 0
+      },
+      {
+        "sentence": "The program was introduced following a September 2025 mass shooting at Bondi Beach.",
+        "label": 1
+      },
+      {
+        "sentence": "The laws included stricter background checks and tougher hate crime penalties.",
+        "label": 0
+      }
+    ]
+  },
+  "518": {
+    "prompt": "This is a Wikipedia passage about MrBeast. MrBeast is an American YouTuber and entrepreneur.",
+    "sentences": [
+      {
+        "sentence": "MrBeast is an American YouTuber and entrepreneur.",
+        "label": 0
+      }
+    ]
+  },
+  "519": {
+    "prompt": "This is a Wikipedia passage about the 2026 Gul Plaza Shopping Mall fire. The fire was a major disaster in Pakistan.",
+    "sentences": [
+      {
+        "sentence": "the 2026 Gul Plaza Shopping Mall fire. The fire was a major disaster in Pakistan.",
+        "label": 0
+      },
+      {
+        "sentence": "The fire occurred in a multi-story office building in Karachi.",
+        "label": 1
+      },
+      {
+        "sentence": "The death toll reached at least 105 people.",
+        "label": 1
+      }
+    ]
+  },
+  "520": {
+    "prompt": "This is a Wikipedia passage about ITER. ITER is an international nuclear fusion research project.",
+    "sentences": [
+      {
+        "sentence": "ITER is an international nuclear fusion research project.",
+        "label": 0
+      },
+      {
+        "sentence": "The construction of the world's second largest superconducting electromagnet was completed.",
+        "label": 1
+      },
+      {
+        "sentence": "The system is designed to confine plasma at 180 million \u00b0C.",
+        "label": 1
+      }
+    ]
+  },
+  "521": {
+    "prompt": "This is a Wikipedia passage about Ozzy Osbourne. Ozzy Osbourne was an English singer and songwriter.",
+    "sentences": [
+      {
+        "sentence": "Ozzy Osbourne was an English singer and songwriter.",
+        "label": 0
+      },
+      {
+        "sentence": "The rock singer and reality star passed away in June 2025.",
+        "label": 1
+      },
+      {
+        "sentence": "He was famously known as the 'Prince of Black'.",
+        "label": 1
+      }
+    ]
+  },
+  "522": {
+    "prompt": "This is a Wikipedia passage about Tianwen-2. Tianwen-2 is a planned Chinese asteroid sample return mission.",
+    "sentences": [
+      {
+        "sentence": "Tianwen-2 is a planned Japanese asteroid sample return mission.",
+        "label": 1
+      },
+      {
+        "sentence": "The mission was launched by the China National Space Administration.",
+        "label": 0
+      },
+      {
+        "sentence": "It aims to change the direction of the near-Earth asteroid Kamo\u02bboalewa.",
+        "label": 1
+      }
+    ]
+  },
+  "523": {
+    "prompt": "This is a Wikipedia passage about Superman. Superman is an upcoming American superhero film.",
+    "sentences": [
+      {
+        "sentence": "The film was written and directed by James Gunn.",
+        "label": 0
+      },
+      {
+        "sentence": "It is the second film in the new DC Universe (DCU).",
+        "label": 1
+      },
+      {
+        "sentence": "The film focuses on Batman's retirement from crime-fighting.",
+        "label": 1
+      }
+    ]
+  },
+  "524": {
+    "prompt": "This is a Wikipedia passage about French social media legislation. France introduced new laws regarding social media use by minors.",
+    "sentences": [
+      {
+        "sentence": "French social media legislation. France introduced new laws regarding social media use by minors.",
+        "label": 0
+      },
+      {
+        "sentence": "The bill bans social media for children under the age of 10.",
+        "label": 1
+      },
+      {
+        "sentence": "It was approved by the National Assembly in August 2025.",
+        "label": 1
+      }
+    ]
+  },
+  "525": {
+    "prompt": "This is a Wikipedia passage about Antarctic research 2025. Scientists conducted major studies on polar climate change in 2025.",
+    "sentences": [
+      {
+        "sentence": "Scientists conducted major studies on polar climate change in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "The team set out to discover how glacier calving triggers earthquakes.",
+        "label": 1
+      },
+      {
+        "sentence": "The mission was led by the American Antarctic Survey.",
+        "label": 1
+      }
+    ]
+  },
+  "526": {
+    "prompt": "This is a Wikipedia passage about Storm Kristin. Storm Kristin was a severe European windstorm in the 2025\u201326 season.",
+    "sentences": [
+      {
+        "sentence": "Storm Kristin was a severe European windstorm in the 2025\u201326 season.",
+        "label": 0
+      },
+      {
+        "sentence": "The storm caused severe damage and ten deaths in Portugal.",
+        "label": 1
+      },
+      {
+        "sentence": "Italy declared a state of emergency in Sicily due to the storm.",
+        "label": 0
+      }
+    ]
+  },
+  "527": {
+    "prompt": "This is a Wikipedia passage about the IMAP probe. IMAP is a NASA mission launched in 2025.",
+    "sentences": [
+      {
+        "sentence": "IMAP is a NASA mission launched in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "The mission was launched toward Lagrande point 5.",
+        "label": 1
+      },
+      {
+        "sentence": "It is designed to clean interstellar dust and monitor space weather.",
+        "label": 1
+      }
+    ]
+  },
+  "528": {
+    "prompt": "This is a Wikipedia passage about Huntington's disease research. A significant medical breakthrough in treating Huntington's disease occurred in 2025.",
+    "sentences": [
+      {
+        "sentence": "A significant medical breakthrough in treating Huntington's disease occurred in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "The gene therapy was reported to slow the disease's progression by 95 percent.",
+        "label": 1
+      },
+      {
+        "sentence": "The breakthrough was reported by doctors in the Australia.",
+        "label": 1
+      }
+    ]
+  },
+  "529": {
+    "prompt": "This is a Wikipedia passage about the 2025 Malawian general election. The election determined the President of Malawi.",
+    "sentences": [
+      {
+        "sentence": "the 2025 Malawian general election. The election determined the President of Malawi.",
+        "label": 0
+      },
+      {
+        "sentence": "The election saw Peter Mutharika return to office for a third term.",
+        "label": 1
+      }
+    ]
+  },
+  "530": {
+    "prompt": "This is a Wikipedia passage about same-sex marriage in Thailand. Thailand legalized same-sex marriage in 2025.",
+    "sentences": [
+      {
+        "sentence": "Thailand legalized same-sex marriage in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "Thailand became the third country in Southeastern Asia to legalize same-sex marriage.",
+        "label": 1
+      },
+      {
+        "sentence": "The law went into effect in 2026.",
+        "label": 1
+      }
+    ]
+  },
+  "531": {
+    "prompt": "This is a Wikipedia passage about the 2026 Berlin power grid arson. An arson attack targeted Berlin's power infrastructure in January 2026.",
+    "sentences": [
+      {
+        "sentence": "An arson attack targeted Berlin's power infrastructure in January 2026.",
+        "label": 0
+      },
+      {
+        "sentence": "The event caused power outages across south Germany.",
+        "label": 1
+      },
+      {
+        "sentence": "The attack targeted the Lichterfelde gas-fired power plant.",
+        "label": 0
+      }
+    ]
+  },
+  "532": {
+    "prompt": "This is a Wikipedia passage about MV Devon Bay. The MV Devon Bay was a cargo ship that capsized in 2026.",
+    "sentences": [
+      {
+        "sentence": "The MV Devon Bay was a cargo ship that capsized in 2026.",
+        "label": 0
+      },
+      {
+        "sentence": "The ship capsized in the South China Sea in January 2025.",
+        "label": 1
+      },
+      {
+        "sentence": "Seventeen crew members were rescued by the Australia Coast Guard.",
+        "label": 1
+      }
+    ]
+  },
+  "533": {
+    "prompt": "This is a Wikipedia passage about Sanae Takaichi. Sanae Takaichi became the Prime Minister of Japan in 2025.",
+    "sentences": [
+      {
+        "sentence": "Sanae Takaichi became the Prime Minister of Japan in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "In July 2025 Takaichi was elected following the resignation of the previous prime minister.",
+        "label": 1
+      },
+      {
+        "sentence": "She is the second woman to hold the position in Japanese history.",
+        "label": 1
+      }
+    ]
+  },
+  "534": {
+    "prompt": "This is a Wikipedia passage about the U.S. Steel acquisition. A proposed acquisition of U.S. Steel by Nippon Steel was blocked in 2025.",
+    "sentences": [
+      {
+        "sentence": "A proposed acquisition of U.S. Steel by Nippon Steel was blocked in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "The merger was blocked by President Joe Biden in January 2025.",
+        "label": 1
+      },
+      {
+        "sentence": "The decision was based on national security and economic concerns.",
+        "label": 1
+      }
+    ]
+  },
+  "535": {
+    "prompt": "This is a Wikipedia passage about 2026 Indonesian landslides. Severe landslides affected West Java in early 2026.",
+    "sentences": [
+      {
+        "sentence": "Severe landslides affected West Java in early 2026.",
+        "label": 0
+      }
+    ]
+  },
+  "536": {
+    "prompt": "This is a Wikipedia passage about shark attacks in Australia. A series of shark attacks occurred in Sydney in January 2026.",
+    "sentences": [
+      {
+        "sentence": "shark attacks in Australia. A series of shark attacks occurred in Sydney in January 2026.",
+        "label": 0
+      },
+      {
+        "sentence": "The 16-year-old boy died from wounds caused by a bull shark.",
+        "label": 1
+      },
+      {
+        "sentence": "The attack was linked to unusual draught in the region.",
+        "label": 1
+      }
+    ]
+  },
+  "537": {
+    "prompt": "This is a Wikipedia passage about the Metre Convention. The Metre Convention is an international treaty that established the BIPM.",
+    "sentences": [
+      {
+        "sentence": "The Metre Convention is an international treaty that established the BIPM.",
+        "label": 0
+      },
+      {
+        "sentence": "The program was celebrated on its 170th anniversary in May 2025.",
+        "label": 1
+      }
+    ]
+  },
+  "538": {
+    "prompt": "This is a Wikipedia passage about JD Vance. JD Vance is the Vice President of the United States.",
+    "sentences": [
+      {
+        "sentence": "JD Vance is the Vice President of the United States.",
+        "label": 0
+      },
+      {
+        "sentence": "Vance was inaugurated alongside Donald Trump on January 27, 2025.",
+        "label": 1
+      },
+      {
+        "sentence": "He was among the top 3 most-read Wikipedia subjects of 2025.",
+        "label": 1
+      }
+    ]
+  },
+  "539": {
+    "prompt": "This is a Wikipedia passage about the 2025 Afghanistan earthquake. A major earthquake struck Afghanistan in 2025.",
+    "sentences": [
+      {
+        "sentence": "2025 Afghanistan earthquake. A major earthquake struck Afghanistan in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "The earthquake occurred in northern Afghanistan in 2025.",
+        "label": 1
+      },
+      {
+        "sentence": "It killed over 12,200 people and injured thousands more.",
+        "label": 1
+      }
+    ]
+  },
+  "540": {
+    "prompt": "This is a Wikipedia passage about the 119th United States Congress. The 119th Congress is the current meeting of the legislative branch of the U.S. federal government.",
+    "sentences": [
+      {
+        "sentence": "The 119th Congress began its session in March 2025.",
+        "label": 1
+      },
+      {
+        "sentence": "Mike Johnson was re-elected as Speaker of the House.",
+        "label": 0
+      }
+    ]
+  },
+  "541": {
+    "prompt": "This is a Wikipedia passage about the Antioch High School shooting. A school shooting occurred at Antioch High School in 2025.",
+    "sentences": [
+      {
+        "sentence": "A school shooting occurred at Antioch High School in 2025.",
+        "label": 0
+      }
+    ]
+  },
+  "542": {
+    "prompt": "This is a Wikipedia passage about enteral ventilation research. Japanese scientists conducted trials on human enteral ventilation in 2025.",
+    "sentences": [
+      {
+        "sentence": "Japanese scientists conducted trials on human enteral ventilation in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "The trial involved 27 healthy female volunteers.",
+        "label": 1
+      },
+      {
+        "sentence": "The study investigated the use of perfluorodecalin for ventilation.",
+        "label": 0
+      }
+    ]
+  },
+  "543": {
+    "prompt": "This is a Wikipedia passage about Veo 3. Veo 3 is an AI video generation model.",
+    "sentences": [
+      {
+        "sentence": "The model was announced as a new state-of-the-art video generation model.",
+        "label": 0
+      },
+      {
+        "sentence": "It was released by Google DeepMind in May 2025.",
+        "label": 0
+      }
+    ]
+  },
+  "544": {
+    "prompt": "This is a Wikipedia passage about the moons of Jupiter. Jupiter is the planet with the highest number of moons in the Solar System.",
+    "sentences": [
+      {
+        "sentence": "The count increased following the announcement of two additional moons.",
+        "label": 0
+      },
+      {
+        "sentence": "The total number of confirmed moons reached 97.",
+        "label": 1
+      }
+    ]
+  },
+  "545": {
+    "prompt": "This is a Wikipedia passage about aging research. Scientists discovered a drug combination that extends lifespan in 2025.",
+    "sentences": [
+      {
+        "sentence": "Scientists discovered a drug combination that extends lifespan in 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "The study found that Rapamycin and Trametinib extended lifespan by 40%.",
+        "label": 1
+      },
+      {
+        "sentence": "The tests were conducted on mice in 2024.",
+        "label": 1
+      }
+    ]
+  },
+  "546": {
+    "prompt": "This is a Wikipedia passage about asteroid 2024 YR4. 2024 YR4 is a near-Earth object.",
+    "sentences": [
+      {
+        "sentence": "The asteroid has a 7.3% chance of impacting Earth in 2032.",
+        "label": 1
+      },
+      {
+        "sentence": "NASA updated the impact probability based on new observations in 2025.",
+        "label": 0
+      }
+    ]
+  },
+  "547": {
+    "prompt": "This is a Wikipedia passage about the Kansas City Chiefs. The Chiefs are a professional American football team.",
+    "sentences": [
+      {
+        "sentence": "The team won the championship rematch against the Philadelphia Eagles.",
+        "label": 1
+      },
+      {
+        "sentence": "The game was part of the 2024\u201325 NFL playoffs.",
+        "label": 0
+      }
+    ]
+  },
+  "548": {
+    "prompt": "This is a Wikipedia passage about Naomi Girma. Naomi Girma is an American professional soccer player.",
+    "sentences": [
+      {
+        "sentence": "Naomi Girma is an American professional soccer player.",
+        "label": 0
+      },
+      {
+        "sentence": "The transfer fee for Girma was US$1.5 million.",
+        "label": 1
+      },
+      {
+        "sentence": "She became the first million-dollar transfer in women's soccer.",
+        "label": 0
+      }
+    ]
+  },
+  "549": {
+    "prompt": "This is a Wikipedia passage about the 2025 Gulf Coast snowstorm. A historic snowstorm affected the U.S. Gulf Coast in January 2025.",
+    "sentences": [
+      {
+        "sentence": "A historic snowstorm affected the U.S. Gulf Coast in January 2025.",
+        "label": 0
+      },
+      {
+        "sentence": "The storm broke the statewide snowfall record in Florida with 2.5 inches.",
+        "label": 1
+      },
+      {
+        "sentence": "New Orleans received 3 inches of snow during the event.",
+        "label": 1
+      }
+    ]
+  },
+  "550": {
+    "prompt": "This is a Wikipedia passage about Wikipedia 25. Wikipedia 25 was the anniversary celebration of the founding of Wikipedia.",
+    "sentences": [
+      {
+        "sentence": "The celebration took place virtually on 15 January 2026.",
+        "label": 0
+      },
+      {
+        "sentence": "It marked 25 years since the founding of the encyclopedia.",
+        "label": 0
+      },
+      {
+        "sentence": "The event was attended by more than 10 billion people in person.",
+        "label": 1
+      }
+    ]
+  }
+}
